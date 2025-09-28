@@ -1,0 +1,7 @@
+# Core
+langchain-core
+langchain-openai
+
+# Misc
+pydantic
+python-dotenv
